@@ -1,0 +1,13 @@
+psycopg2-binary
+python-dotenv
+numpy
+pandas
+requests
+pydantic
+scikit-learn
+matplotlib
+sqlalchemy
+seaborn
+xgboost
+scipy
+joblib

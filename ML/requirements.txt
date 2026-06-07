@@ -1,0 +1,10 @@
+psycopg2
+dotenv 
+pandas
+matplotlib
+numpy 
+pytz
+pyarrow
+scikit-learn
+xgboost
+fastparquet
